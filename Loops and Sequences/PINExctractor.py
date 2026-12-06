@@ -8,3 +8,6 @@ white and bright
 until the end of the night"""
 
 pin_extractor(poem)
+
+programming_languages = ('Rust', 'Java', 'Python', 'C++', 'Rust', 'Python')
+print(sorted(programming_languages))
